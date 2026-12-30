@@ -34,6 +34,7 @@
     <div class="wrap bar">
       <a class="brand" href="#home-section"><img src="profile/mark.svg" alt="" width="38" height="36">Chanwoo Kim</a>
       <nav id="navigation" aria-label="메인 메뉴" data-label="Main menu">
+        <a href="#mujoco-section">DARU</a>
         <a href="#projects-section" data-en="Projects">프로젝트</a>
         <a href="#about-section" data-en="About">소개</a>
         <a href="#contact-section" data-en="Contact">연락처</a>
@@ -59,7 +60,7 @@
           <p class="lead" data-en="I design humanoid upper bodies and study how robots use both hands to grasp and move objects.">휴머노이드 상체를 설계하고, 로봇이 두 손으로<br>물체를 집고 옮기는 방법을 연구합니다.</p>
           <div class="actions">
             <a class="btn primary" href="#projects-section"><span data-en="View projects">프로젝트 보기</span><svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
-            <a class="btn secondary" href="mujoco_wasm/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#play"/></svg><span data-en="Try DARU">DARU 시뮬레이터</span></a>
+            <a class="btn secondary" href="#mujoco-section"><svg aria-hidden="true"><use href="#play"/></svg><span data-en="Try DARU">DARU 시뮬레이터</span></a>
           </div>
         </div>
         <figure class="model" aria-label="DARU 상체 렌더링" data-label="DARU upper-body renders">
@@ -79,6 +80,14 @@
         </figure>
       </div>
     </section>
+    <section class="wrap simulator" id="mujoco-section" aria-labelledby="sim-title">
+      <div class="section-heading">
+        <h2 id="sim-title" data-en="DARU simulator">DARU 시뮬레이터</h2>
+        <a class="text-link" href="mujoco_wasm/" target="_blank" rel="noopener"><span data-en="Open in new tab">새 탭에서 열기</span><svg aria-hidden="true"><use href="#open"/></svg></a>
+      </div>
+      <p id="sim-help" data-en="When the hand controls light up, select a hand with the Hand button or T key. Hold a position or rotation button to move it.">조작 패널이 켜지면 Hand 버튼이나 T 키로 손을 고르세요. 위치나 회전 버튼을 길게 누르면 손이 움직입니다.</p>
+      <iframe src="mujoco_wasm/index.html" title="DARU MuJoCo" aria-describedby="sim-help" loading="lazy" allowfullscreen></iframe>
+    </section>
     <section class="wrap projects block" id="projects-section" aria-labelledby="project-title">
       <div class="section-heading">
         <h2 id="project-title" data-en="Selected projects">주요 프로젝트</h2>
@@ -97,16 +106,16 @@
             <span class="action-link"><span data-en="Explore RoK-4">연구 페이지 보기</span><svg aria-hidden="true"><use href="#open"/></svg></span>
           </a>
         </article>
-        <article id="mujoco-section">
-          <a class="work" href="mujoco_wasm/" target="_blank" rel="noopener">
+        <article>
+          <a class="work" href="#mujoco-section">
             <div class="poster sim">
               <img src="profile/simulator.webp" width="1040" height="620" alt="DARU 시뮬레이션 화면" data-alt="DARU simulation" loading="lazy">
               <span class="category">Simulation</span>
               <span class="round"><svg aria-hidden="true"><use href="#play"/></svg></span>
             </div>
             <h3>DARU MuJoCo</h3>
-            <p data-en="Move DARU’s hand toward the drawer handle in a browser-based simulation. When the controls light up, select a hand with the Hand button or T key. Hold a position or rotation button to move.">브라우저에서 DARU의 손을 서랍 손잡이까지 움직여 보세요. 조작 패널이 켜지면 Hand 버튼이나 T 키로 손을 고른 뒤, 위치나 회전 버튼을 길게 누르면 됩니다.</p>
-            <span class="action-link"><span data-en="Launch simulator">시뮬레이터 실행</span><svg aria-hidden="true"><use href="#open"/></svg></span>
+            <p data-en="This browser-based MuJoCo simulation uses inverse kinematics to move DARU’s arms. Try reaching for the drawer handle and closing the fingers around it.">MuJoCo와 역기구학을 이용해 손의 목표 위치와 방향에 맞춰 DARU의 팔을 움직이는 시뮬레이터입니다. 서랍 손잡이에 손을 뻗고 손가락을 오므려 보세요.</p>
+            <span class="action-link"><span data-en="Try the simulator">시뮬레이터로 이동</span><svg class="up" aria-hidden="true"><use href="#arrow"/></svg></span>
           </a>
         </article>
       </div>

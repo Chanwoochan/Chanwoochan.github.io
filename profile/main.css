@@ -96,6 +96,11 @@ h1 i{display:inline-block;background:var(--orange);width:.122em;aspect-ratio:1;b
 .count i{margin:0 .58em;color:#afb5bb;font-style:normal}
 .count b{color:var(--ink);font-weight:700}
 .block{padding-block:clamp(72px,7.5vw,116px)}
+.simulator{margin-top:clamp(50px,4.6vw,74px);scroll-margin-top:24px}
+.simulator .section-heading{margin-bottom:12px;gap:12px}
+.simulator .text-link{flex:none}
+#sim-help{color:var(--muted);font-size:17px;line-height:1.6;margin-bottom:22px}
+.simulator iframe{display:block;width:100%;height:680px;height:clamp(440px,calc(100svh - 240px),680px);border:0;border-radius:16px;background:#05070a}
 .projects{padding-top:clamp(60px,5.6vw,88px)}
 .section-heading,.footer-line{justify-content:space-between}
 .section-heading{margin-bottom:32px}
@@ -158,7 +163,7 @@ footer{padding:82px 0 30px}
 @media(max-width:960px){
   :root{--inner:90vw}
   .bar{gap:28px}
-  nav{gap:24px}
+  nav{gap:20px}
   .hero-inner{min-height:484px}
   .intro{width:51%;padding-block:58px}
   .lead{font-size:16px;margin-top:19px}
@@ -223,6 +228,11 @@ footer{padding:82px 0 30px}
   .count{font-size:12px}
   .count i{margin:0 4px}
   .block{padding-block:56px}
+  .simulator{margin-top:42px;scroll-margin-top:16px}
+  .simulator h2{font-size:clamp(21px,5.8vw,29px)}
+  .simulator .text-link{font-size:13px}
+  #sim-help{font-size:15px;margin-bottom:16px}
+  .simulator iframe{height:clamp(510px,calc(100svh - 218px),680px);border-radius:12px}
   .section-heading{margin-bottom:24px}
   h2{font-size:29px}
   .text-link{gap:4px;font-size:14px}
@@ -267,6 +277,20 @@ footer{padding:82px 0 30px}
   .model figcaption:before,.signal{display:none}
   :lang(en) .section-heading h2{font-size:20px}
   .footer-line{gap:10px}
+}
+@media(max-height:720px){
+  .simulator{display:flex;flex-direction:column;scroll-margin-top:12px}
+  #sim-help{order:1;margin:12px 0 0}
+  .simulator iframe{height:clamp(420px,calc(100svh - var(--bar) - 82px),560px)}
+}
+@media(max-height:540px) and (orientation:landscape){
+  .simulator .section-heading{height:32px;margin-bottom:8px}
+  .simulator h2{font-size:23px}
+  .simulator iframe{height:clamp(286px,calc(100svh - var(--bar) - 60px),440px)}
+}
+@media(max-height:420px) and (orientation:landscape){
+  .simulator{scroll-margin-top:-34px}
+  .simulator iframe{height:clamp(286px,calc(100svh - var(--bar) - 12px),360px)}
 }
 @media(prefers-reduced-motion:reduce){
   :root{scroll-behavior:auto}

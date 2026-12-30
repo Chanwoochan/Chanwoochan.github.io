@@ -186,6 +186,14 @@
             };
             addEventListener('resize', fitAbovePad);
             fitAbovePad();
+            // Stop rendering offscreen without resetting the robot or the user's pause setting.
+            if (window.parent !== window && 'IntersectionObserver' in window) {
+              const render = demo.render.bind(demo);
+              const visibility = new IntersectionObserver(([entry]) => {
+                demo.renderer.setAnimationLoop(entry.isIntersecting ? render : null);
+              });
+              visibility.observe(document.documentElement);
+            }
           },
           error(error) {
             message.textContent = 'Load failed. See browser console.';
