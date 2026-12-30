@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>MuJoCo Demo</title>
+    <title>DARU MuJoCo | Chanwoo Kim</title>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <meta name="application-name" content="mujoco_wasm">
-    <meta name="description" content="MuJoCo Testbed">
+    <meta name="description" content="Explore DARU in MuJoCo. Use the hand target pad to position, rotate and close either hand.">
     <meta name="keywords" content="MuJoCo">
     <meta name="author" content="zalo">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover, user-scalable=no, shrink-to-fit=0">
@@ -88,6 +88,38 @@
         pointer-events: none;
         transition: opacity 220ms ease;
       }
+      @media (max-width: 900px), (max-height: 790px) {
+        .lil-gui.root.autoPlace { right: 8px; z-index: 1100; }
+        .lil-gui.root.closed { width: 112px; }
+        .hand-pad {
+          right: 8px !important;
+          bottom: 8px !important;
+          box-sizing: border-box;
+          padding: 10px !important;
+          width: 246px !important;
+        }
+        .hand-pad > div:last-child { display: none; }
+        .hand-pad > div:nth-child(2) { font-size: 10px; }
+      }
+      @media (max-width: 600px) and (orientation: portrait) {
+        .hand-pad {
+          position: fixed !important;
+          width: calc(100% - 16px) !important;
+          height: calc(268px + env(safe-area-inset-bottom));
+          bottom: 0 !important;
+          background: #0e1925 !important;
+        }
+        .hand-pad > div:nth-child(2) { margin-bottom: 6px !important; }
+        .hand-pad > button { margin-bottom: 7px !important; }
+        .hand-pad > div:nth-child(4) button { padding: 9px 0 !important; }
+      }
+      @media (max-height: 540px) and (orientation: landscape) {
+        .lil-gui.root.autoPlace { left: 6px; right: auto; }
+        .hand-pad { width: min(230px, 36vw) !important; }
+        .hand-pad > div:nth-child(2) { margin-bottom: 4px !important; }
+        .hand-pad > div:nth-child(4) button { padding: 7px 0 !important; }
+        .hand-pad > div:first-child > div { font-size: 10px; }
+      }
     </style>
   </head>
 
@@ -134,6 +166,26 @@
             append('Ready');
             window.setTimeout(() => overlay.classList.add('is-hidden'), 180);
             window.setTimeout(() => overlay.remove(), 500);
+            const demo = window.mujocoDemo;
+            if (!demo?.rightTargetPad) return;
+            demo.rightTargetPad.classList.add('hand-pad');
+            const compact = matchMedia('(max-width: 900px), (max-height: 790px)');
+            const portrait = matchMedia('(max-width: 600px) and (orientation: portrait)');
+            if (compact.matches) demo.gui.close();
+            compact.addEventListener('change', () => {
+              if (compact.matches) demo.gui.close();
+              else demo.gui.open();
+            });
+            // The renderer already restores its full size on each window resize.
+            const fitAbovePad = () => {
+              if (!portrait.matches) return;
+              const height = Math.max(120, innerHeight - demo.rightTargetPad.offsetHeight);
+              demo.camera.aspect = innerWidth / height;
+              demo.camera.updateProjectionMatrix();
+              demo.renderer.setSize(innerWidth, height);
+            };
+            addEventListener('resize', fitAbovePad);
+            fitAbovePad();
           },
           error(error) {
             message.textContent = 'Load failed. See browser console.';

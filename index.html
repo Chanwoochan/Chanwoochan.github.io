@@ -1,892 +1,158 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="ko">
 <head>
-	<title>김찬우</title>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-	<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-
-	<link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-	<link rel="stylesheet" href="css/animate.css">
-
-	<link rel="stylesheet" href="css/owl.carousel.min.css">
-	<link rel="stylesheet" href="css/owl.theme.default.min.css">
-	<link rel="stylesheet" href="css/magnific-popup.css">
-
-	<link rel="stylesheet" href="css/aos.css">
-
-	<link rel="stylesheet" href="css/ionicons.min.css">
-
-	<link rel="stylesheet" href="css/flaticon.css">
-	<link rel="stylesheet" href="css/icomoon.css">
-	<link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>김찬우 | 스완로보틱스 프로 · Robotics Engineer</title>
+  <meta name="description" content="스완로보틱스 김찬우 프로의 로보틱스 포트폴리오. 휴머노이드 상체 설계와 양손 조작 연구, RoK-4와 DARU MuJoCo 시뮬레이터를 소개합니다.">
+  <meta name="theme-color" content="#f6f7f8">
+  <meta property="og:title" content="김찬우 · Chanwoo Kim — Robotics Engineer">
+  <meta property="og:description" content="휴머노이드 상체와 양손 조작 연구 | 스완로보틱스">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chanwoochan.github.io/">
+  <meta property="og:image" content="https://chanwoochan.github.io/profile/cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://chanwoochan.github.io/">
+  <link rel="icon" href="profile/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="profile/portfolio.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="profile/main.css">
+  <script defer src="profile/main.js"></script>
 </head>
-
-<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-
-
-	<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-		<div class="container">
-			<a class="navbar-brand" href="index.html"><span>C</span>hanWooKim</a>
-			<button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse"
-				data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-				<span class="oi oi-menu"></span> Menu
-			</button>
-
-			<div class="collapse navbar-collapse" id="ftco-nav">
-				<ul class="navbar-nav nav ml-auto">
-					<li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-					<li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-					<li class="nav-item"><a href="#education-section" class="nav-link"><span>Education</span></a></li>
-					<li class="nav-item"><a href="#projects-section" class="nav-link"><span>Projects</span></a></li>
-					<li class="nav-item"><a href="#side-projects-section" class="nav-link"><span>Side
-								Projects</span></a>
-					</li>
-					<li class="nav-item"><a href="#blog-section" class="nav-link"><span>My Blog</span></a></li>
-					<li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-				</ul>
-			</div>
-		</div>
-	</nav>
-	<section class="hero-wrap js-fullheight">
-		<div class="overlay"></div>
-		<div class="container">
-			<div class="row no-gutters slider-text js-fullheight justify-content-center align-items-center">
-				<div class="col-lg-8 col-md-6 ftco-animate d-flex align-items-center">
-					<div class="text text-center">
-						<span class="subheading">Chanwoochan</span>
-						<h1>김찬우</h1>
-						<h2>My research field is
-							<span class="txt-rotate" data-period="500"
-								data-rotate='[  "Humanoid Upper-body", "Physical AI", "Manipulation"]'></span>
-						</h2>
-					</div>
-				</div>
-			</div>
-		</div>
-		</div>
-		<div class="mouse">
-			<a href="#" class="mouse-icon">
-				<div class="mouse-wheel"><span class="ion-ios-arrow-round-down"></span></div>
-			</a>
-		</div>
-	</section>
-
-	<!-- MuJoCo WASM Section -->
-	<section class="ftco-section" id="mujoco-section" style="padding-top:40px;">
-	<div class="container">
-		<div class="row justify-content-center mb-4">
-		<div class="col-md-10 text-center ftco-animate">
-			<h2 class="mb-2">제 로봇 DARU를 움직여보세요!</h2>
-			<p class="mb-0">Actuator의 슬라이드바를 조절하여 DARU의 관절을 움직여보세요!</p>
-			<p class="mb-0">[이 시뮬레이션환경은 MuJoCo WASM을 사용하여 구현되었습니다.]</p>
-		</div>
-		</div>
-
-		<div class="row justify-content-center">
-		<div class="col-md-12 ftco-animate">
-			<div style="background:#000;border-radius:16px;overflow:hidden;box-shadow:0 15px 40px rgba(0,0,0,.35);">
-			<iframe
-				src="mujoco_wasm/index.html"
-				style="width:100%;height:680px;border:0;display:block;"
-				loading="lazy"
-				allow="fullscreen"
-			></iframe>
-			</div>
-		</div>
-		</div>
-	</div>
-	</section>
-
-	<section class="ftco-about img ftco-section ftco-no-pt ftco-no-pb" id="about-section">
-		<div class="container">
-			<div class="row d-flex no-gutters">
-				<div class="col-md-6 col-lg-6 d-flex">
-					<div class="img-about img d-flex align-items-stretch">
-						<div class="overlay"></div>
-						<div class="img d-flex align-self-stretch align-items-center"
-							style="background-image:url(images/about.jpg);">
-						</div>
-					</div>
-				</div>
-				<div class="col-md-6 col-lg-6 pl-md-5 py-5">
-					<div class="row justify-content-start pb-3">
-						<div class="col-md-12 heading-section ftco-animate">
-							<h1 class="big">About</h1>
-							<h2 class="mb-4">About Me</h2>
-							<p>저는 로봇이 너무 좋아요 하하. </p>
-							<ul class="about-info mt-4 px-md-0 px-2">
-								<li class="d-flex"><span>Name:</span> <span>김찬우</span></li>
-								<li class="d-flex"><span>Address:</span> <span>서울시 성북구 정릉동</span></li>
-								<li class="d-flex"><span>Email:</span> <span>kcwjoma@kookmin.ac.kr</span></li>
-								<li class="d-flex"><span>Phone: </span> <span>+82 10-6392-1883</span></li>
-							</ul>
-						</div>
-					</div>
-					<!-- <div class="counter-wrap ftco-animate d-flex mt-md-3">
-						<div class="text">
-							<p class="mb-4">
-								<span class="number" data-number="24">0</span>
-								<span>Project complete</span>
-							</p>
-							<p><a target="_blank"
-									href="https://drive.google.com/file/d/1uJg0Yun35HWc4YsEKfEX5L6Uyik5MPl_/view?usp=sharing"
-									class="btn btn-primary py-3 px-3">이력서 다운받기</a></p>
-						</div>
-					</div> -->
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<!-- <section class="ftco-section ftco-no-pb ftco-counter img" id="section-counter">
-		<div class="container-fluid px-md-5">
-			<div class="row d-md-flex align-items-center">
-				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-					<div class="block-18 shadow">
-						<div class="text">
-							<strong class="number" data-number="365">0</strong>
-							<span>코딩한 일수</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-					<div class="block-18 shadow">
-						<div class="text">
-							<strong class="number" data-number="100">0</strong>
-							<span>Complete Projects</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-					<div class="block-18 shadow">
-						<div class="text">
-							<strong class="number" data-number="100">0</strong>
-							<span>Happy Customers</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-					<div class="block-18 shadow">
-						<div class="text">
-							<strong class="number" data-number="50">0</strong>
-							<span>Cups of coffee</span>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-
-	<section class="ftco-section ftco-no-pb goto-here" id="resume-section">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-3">
-					<nav id="navi">
-						<ul>
-							<li><a href="#page-1">Education</a></li>
-							<li><a href="#page-2">Experience</a></li>
-							<li><a href="#page-3">Skills</a></li>
-							<li><a href="#page-4">Projects</a></li>
-						</ul>
-					</nav>
-				</div>
-				<div class="col-md-9" id="education-section">
-					<div id="page-1" class="page one">
-						<h2 class="heading">Education</h2>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">2010-2015</span>
-								<h2>컴퓨터 공학 & 전자 공학 복수 전공</h2>
-								<span class="position">Handong Global Univercity</span>
-								<p>전산 동아리 활동과 기숙사 생활을 통해, 함께 일하는 밥을 배웠습니다. Computer Science 기초 지식을 4년간 탄탄히 쌓아 빠르고 올바른
-									방향으로 성장할 수 있는 개발자가 되었습니다. </p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">2014-2015</span>
-								<h2>Computer Processing Systems/Computer Software</h2>
-								<span class="position">Cambridge University</span>
-								<p>A small river named Duden flows by their place and supplies it with the necessary
-									regelialia. It is a paradisematic country, in which roasted parts of sentences fly
-									into your mouth.</p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">2014-2015</span>
-								<h2>Diploma in Computer</h2>
-								<span class="position">Cambridge University</span>
-								<p>A small river named Duden flows by their place and supplies it with the necessary
-									regelialia. It is a paradisematic country, in which roasted parts of sentences fly
-									into your mouth.</p>
-							</div>
-						</div>
-					</div>
-
-					<div id="page-2" class="page two">
-						<h2 class="heading">Work Experience</h2>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">2019.09-2021.04(1년 8개월)</span>
-								<h2>Full Stack Developer</h2>
-								<span class="position">주식회사 더라피스</span>
-								<p>동남아 스파 예약 서비스 Web 개발, 온라인 요가 수업 예약/결제 서비스 개발<br /></p>
-								<b class="text-primary">기술 스택</b>
-								<p>ReactJS, Next.js,Typescript, Styled-components, AWS S3 static hosting</p>
-								<b class="text-primary">주요 업무 </b>
-								<div>
-									<div> - React + typescript 기반 웹 서비스 개발/운영</div>
-									<div> - 디자인 시스템 도입을 위한 UI 컴포넌트 관리용 storybook 도입</div>
-									<div> - SEO를 위한 Next.js 도입</div>
-									<div> - Serverless 환경을 위한 s3 기반의 static hosting 구축</div>
-								</div>
-								</p>
-							</div>
-
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">2014-2015</span>
-								<h2>Web Designer</h2>
-								<span class="position">Cambridge University</span>
-								<p>A small river named Duden flows by their place and supplies it with the necessary
-									regelialia. It is a paradisematic country, in which roasted parts of sentences
-									fly
-									into your mouth.</p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">2014-2015</span>
-								<h2>Web Marketing</h2>
-								<span class="position">Cambridge University</span>
-								<p>A small river named Duden flows by their place and supplies it with the necessary
-									regelialia. It is a paradisematic country, in which roasted parts of sentences
-									fly
-									into your mouth.</p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">2014-2015</span>
-								<h2>Art &amp; Creative Director</h2>
-								<span class="position">Side Tech</span>
-								<p>A small river named Duden flows by their place and supplies it with the necessary
-									regelialia. It is a paradisematic country, in which roasted parts of sentences
-									fly
-									into your mouth.</p>
-							</div>
-						</div>
-					</div>
-					<div id="page-3" class="page three">
-						<h2 class="heading">Skills</h2>
-						<div class="row progress-circle mb-5">
-							<div class="col-lg-4 mb-4">
-								<div class="bg-white rounded-lg shadow p-4">
-									<h2 class="h5 font-weight-bold text-center mb-4">CSS</h2>
-
-									<div class="progress mx-auto" data-value='90'>
-										<span class="progress-left">
-											<span class="progress-bar border-primary"></span>
-										</span>
-										<span class="progress-right">
-											<span class="progress-bar border-primary"></span>
-										</span>
-										<div
-											class="progress-value w-100 h-100 rounded-circle d-flex align-items-center justify-content-center">
-											<div class="h2 font-weight-bold">90<sup class="small">%</sup></div>
-										</div>
-									</div>
-
-									<div class="row text-center mt-4">
-										<div class="col-6 border-right">
-											<div class="h4 font-weight-bold mb-0">28%</div><span
-												class="small text-gray">Last week</span>
-										</div>
-										<div class="col-6">
-											<div class="h4 font-weight-bold mb-0">60%</div><span
-												class="small text-gray">Last month</span>
-										</div>
-									</div>
-								</div>
-							</div>
-
-							<div class="col-lg-4 mb-4">
-								<div class="bg-white rounded-lg shadow p-4">
-									<h2 class="h5 font-weight-bold text-center mb-4">HTML</h2>
-
-									<div class="progress mx-auto" data-value='80'>
-										<span class="progress-left">
-											<span class="progress-bar border-primary"></span>
-										</span>
-										<span class="progress-right">
-											<span class="progress-bar border-primary"></span>
-										</span>
-										<div
-											class="progress-value w-100 h-100 rounded-circle d-flex align-items-center justify-content-center">
-											<div class="h2 font-weight-bold">80<sup class="small">%</sup></div>
-										</div>
-									</div>
-
-									<div class="row text-center mt-4">
-										<div class="col-6 border-right">
-											<div class="h4 font-weight-bold mb-0">28%</div><span
-												class="small text-gray">Last week</span>
-										</div>
-										<div class="col-6">
-											<div class="h4 font-weight-bold mb-0">60%</div><span
-												class="small text-gray">Last month</span>
-										</div>
-									</div>
-								</div>
-							</div>
-
-							<div class="col-lg-4 mb-4">
-								<div class="bg-white rounded-lg shadow p-4">
-									<h2 class="h5 font-weight-bold text-center mb-4">jQuery</h2>
-
-									<div class="progress mx-auto" data-value='75'>
-										<span class="progress-left">
-											<span class="progress-bar border-primary"></span>
-										</span>
-										<span class="progress-right">
-											<span class="progress-bar border-primary"></span>
-										</span>
-										<div
-											class="progress-value w-100 h-100 rounded-circle d-flex align-items-center justify-content-center">
-											<div class="h2 font-weight-bold">75<sup class="small">%</sup></div>
-										</div>
-									</div>
-
-									<div class="row text-center mt-4">
-										<div class="col-6 border-right">
-											<div class="h4 font-weight-bold mb-0">28%</div><span
-												class="small text-gray">Last week</span>
-										</div>
-										<div class="col-6">
-											<div class="h4 font-weight-bold mb-0">60%</div><span
-												class="small text-gray">Last month</span>
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="row">
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>React</h3>
-									<div class="progress">
-										<div class="progress-bar color-1" role="progressbar" aria-valuenow="90"
-											aria-valuemin="0" aria-valuemax="100" style="width:90%">
-											<span>90%</span>
-										</div>
-									</div>
-								</div>
-							</div>
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>jQuery</h3>
-									<div class="progress">
-										<div class="progress-bar color-2" role="progressbar" aria-valuenow="85"
-											aria-valuemin="0" aria-valuemax="100" style="width:85%">
-											<span>85%</span>
-										</div>
-									</div>
-								</div>
-							</div>
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>HTML5</h3>
-									<div class="progress">
-										<div class="progress-bar color-3" role="progressbar" aria-valuenow="95"
-											aria-valuemin="0" aria-valuemax="100" style="width:95%">
-											<span>95%</span>
-										</div>
-									</div>
-								</div>
-							</div>
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>CSS3</h3>
-									<div class="progress">
-										<div class="progress-bar color-4" role="progressbar" aria-valuenow="90"
-											aria-valuemin="0" aria-valuemax="100" style="width:90%">
-											<span>90%</span>
-										</div>
-									</div>
-								</div>
-							</div>
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>WordPress</h3>
-									<div class="progress">
-										<div class="progress-bar color-5" role="progressbar" aria-valuenow="70"
-											aria-valuemin="0" aria-valuemax="100" style="width:70%">
-											<span>70%</span>
-										</div>
-									</div>
-								</div>
-							</div>
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>SEO</h3>
-									<div class="progress">
-										<div class="progress-bar color-6" role="progressbar" aria-valuenow="80"
-											aria-valuemin="0" aria-valuemax="100" style="width:80%">
-											<span>80%</span>
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-					<div id="page-4" class="page four">
-						<h2 id="projects-section" class="heading">Projects</h2>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">2019.09-2020.08</span>
-								<div class="d-flex">
-									<h2>웰리스 여행 상품 예약 플랫폼 개발</h2>
-									<div>&nbsp;<a class="btn btn-outline-secondary" target="_blank"
-											class="btn btn-outline-secondary"
-											href="https://github.com/congchu/portfolio-template-2">Github</a>&nbsp;<a
-											class="btn btn-outline-secondary" target="_blank"
-											href="/images/project_1_screenshot.png">스크린샷</a>&nbsp;<a
-											class="btn btn-outline-secondary" target="_blank"
-											href="https://www.wellytravel.com/">Link</a>
-									</div>
-								</div>
-								<span class="position">주식회사 더라피스</span>
-								<div> <b class="text-dark">기술 스택 : </b>React, Typescript, Next.js, Styled-Component,
-									MobX
-								</div>
-								<div> <b class="text-dark">주요 기능 : </b> 회원 관리 및 SNS 로그인, 상품 리스트 확인, 상품 상세 정보
-									확인, 예약 관리, 결제 </div>
-								<p> React </p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">2014-2015</span>
-								<h2>Top 5 LeaderShip Exellence Winner</h2>
-								<span class="position">Cambridge University</span>
-								<p>A small river named Duden flows by their place and supplies it with the necessary
-									regelialia. It is a paradisematic country, in which roasted parts of sentences
-									fly
-									into your mouth.</p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">2014-2015</span>
-								<h2>Top 4 Web Tester</h2>
-								<span class="position">Cambridge University</span>
-								<p>A small river named Duden flows by their place and supplies it with the necessary
-									regelialia. It is a paradisematic country, in which roasted parts of sentences
-									fly
-									into your mouth.</p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">2014-2015</span>
-								<h2>Art &amp; Creative Director</h2>
-								<span class="position">Cambridge University</span>
-								<p>A small river named Duden flows by their place and supplies it with the necessary
-									regelialia. It is a paradisematic country, in which roasted parts of sentences
-									fly
-									into your mouth.</p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-
-	<section class="ftco-section ftco-project">
-		<div class="container-fluid px-md-0">
-			<div class="row no-gutters justify-content-center pb-5">
-				<div class="col-md-12 heading-section text-center ftco-animate">
-					<h1 class="big big-2">Projects</h1>
-					<h2 id="side-projects-section" class="mb-4">Side Projects</h2>
-					<p>꾸준히 사이드 프로젝트를 진행하며, 다양한 분야의 기술 스택을 경험해왔습니다.</p>
-				</div>
-			</div>
-			<div class="row no-gutters">
-				<div class="col-md-4">
-					<div class="project img ftco-animate d-flex justify-content-center align-items-center"
-						style="background-image: url(images/side-project-1.png);">
-						<div class="overlay"></div>
-						<div class="text text-center p-4">
-							<h3><a target="_blank" href="https://qpi.kr/"> QPI - 소개팅 서비스 소개 페이지 개발</a></h3>
-							<span>UI/UX 디자인부터 웹 호스팅까지 전체 영역을 담당하였습니다.</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4">
-					<div class="project img ftco-animate d-flex justify-content-center align-items-center"
-						style="background-image: url(images/work-2.jpg);">
-						<div class="overlay"></div>
-						<div class="text text-center p-4">
-							<h3><a href="#">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-4">
-					<div class="project img ftco-animate d-flex justify-content-center align-items-center"
-						style="background-image: url(images/work-3.jpg);">
-						<div class="overlay"></div>
-						<div class="text text-center p-4">
-							<h3><a href="#">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4">
-					<div class="project img ftco-animate d-flex justify-content-center align-items-center"
-						style="background-image: url(images/work-4.jpg);">
-						<div class="overlay"></div>
-						<div class="text text-center p-4">
-							<h3><a href="#">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4">
-					<div class="project img ftco-animate d-flex justify-content-center align-items-center"
-						style="background-image: url(images/work-5.jpg);">
-						<div class="overlay"></div>
-						<div class="text text-center p-4">
-							<h3><a href="#">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4">
-					<div class="project img ftco-animate d-flex justify-content-center align-items-center"
-						style="background-image: url(images/work-6.jpg);">
-						<div class="overlay"></div>
-						<div class="text text-center p-4">
-							<h3><a href="#">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<section class="ftco-section" id="blog-section">
-		<div class="container">
-			<div class="row justify-content-center mb-5 pb-5">
-				<div class="col-md-7 heading-section text-center ftco-animate">
-					<h1 class="big big-2">Blog</h1>
-					<h2 class="mb-4">My Blog</h2>
-					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p>
-				</div>
-			</div>
-			<div class="row d-flex">
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="single.html" class="block-20" style="background-image: url('images/image_1.jpg');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-							<h3 class="heading"><a href="single.html">Why Lead Generation is Key for Business Growth</a>
-							</h3>
-							<div class="d-flex align-items-center mb-3 meta">
-								<p class="mb-0">
-									<span class="mr-2">Sept. 12, 2019</span>
-									<a href="#" class="mr-2">Admin</a>
-									<a href="#" class="meta-chat"><span class="icon-chat"></span> 3</a>
-								</p>
-							</div>
-							<p>A small river named Duden flows by their place and supplies it with the necessary
-								regelialia.</p>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="single.html" class="block-20" style="background-image: url('images/image_2.jpg');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-							<h3 class="heading"><a href="single.html">Why Lead Generation is Key for Business Growth</a>
-							</h3>
-							<div class="d-flex align-items-center mb-3 meta">
-								<p class="mb-0">
-									<span class="mr-2">Sept. 12, 2019</span>
-									<a href="#" class="mr-2">Admin</a>
-									<a href="#" class="meta-chat"><span class="icon-chat"></span> 3</a>
-								</p>
-							</div>
-							<p>A small river named Duden flows by their place and supplies it with the necessary
-								regelialia.</p>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry">
-						<a href="single.html" class="block-20" style="background-image: url('images/image_3.jpg');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-							<h3 class="heading"><a href="single.html">Why Lead Generation is Key for Business Growth</a>
-							</h3>
-							<div class="d-flex align-items-center mb-3 meta">
-								<p class="mb-0">
-									<span class="mr-2">Sept. 12, 2019</span>
-									<a href="#" class="mr-2">Admin</a>
-									<a href="#" class="meta-chat"><span class="icon-chat"></span> 3</a>
-								</p>
-							</div>
-							<p>A small river named Duden flows by their place and supplies it with the necessary
-								regelialia.</p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section> -->
-
-	<section class="ftco-section ftco-hireme img" style="background-image: url(images/bg_1.jpg)">
-		<div class="overlay"></div>
-		<div class="container">
-			<div class="row justify-content-center">
-				<div class="col-md-7 ftco-animate text-center">
-					<h2>포트폴리오 <span>페이지 공사중</span> 입니다.</h2>
-					<p>이 포트폴리오는 템플릿을 통해 수정되어 제작되고 있으며, 템플릿 정보는 깃허브 레포를 통해 확인하실 수 있습니다.</p>
-					<p class="mb-0"><a href="#" class="btn btn-primary py-3 px-5">미완성 사이트.</a></p>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-		<div class="container">
-			<div class="row justify-content-center mb-5 pb-3">
-				<div class="col-md-7 heading-section text-center ftco-animate">
-					<h1 class="big big-2">Contact</h1>
-					<h2 class="mb-4">Contact Me</h2>
-					<p>아직 석사과정입니다.</p>
-				</div>
-			</div>
-
-			<div class="row d-flex contact-info mb-5">
-				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
-					<div class="align-self-stretch box text-center p-4 shadow">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="icon-map-signs"></span>
-						</div>
-						<div>
-							<h3 class="mb-4">Address</h3>
-							<p>서울시 성북구 정릉동</p>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
-					<div class="align-self-stretch box text-center p-4 shadow">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="icon-phone2"></span>
-						</div>
-						<div>
-							<h3 class="mb-4">Contact Number</h3>
-							<p><a href="tel://1234567920">+ 010 6392 1883</a></p>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
-					<div class="align-self-stretch box text-center p-4 shadow">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="icon-paper-plane"></span>
-						</div>
-						<div>
-							<h3 class="mb-4">Email Address</h3>
-							<p><a href="mailto:info@yoursite.com">kcwjoma@kookmin.ac.kr</a></p>
-						</div>
-					</div>
-				</div>
-				<!-- <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-					<div class="align-self-stretch box text-center p-4 shadow">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="icon-globe"></span>
-						</div>
-						<div>
-							<h3 class="mb-4">Website</h3>
-							<p><a href="#">yoursite.com</a></p>
-						</div>
-					</div>
-				</div> -->
-			</div>
-
-		</div>
-	</section>
-
-
-	<footer class="ftco-footer ftco-section">
-		<div class="container">
-
-			<div class="row">
-				<div class="col-md-12 text-center">
-					<p>
-						<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-						Copyright &copy;
-						<script>document.write(new Date().getFullYear());</script> All rights reserved | This template
-						is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a
-							href="https://colorlib.com" target="_blank">Colorlib</a>
-						<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-					</p>
-				</div>
-			</div>
-		</div>
-	</footer>
-
-
-
-	<!-- loader -->
-	<div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px">
-			<circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
-			<circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
-				stroke="#F96D00" />
-		</svg></div>
-
-
-	<script src="js/jquery.min.js"></script>
-	<script src="js/jquery-migrate-3.0.1.min.js"></script>
-	<script src="js/popper.min.js"></script>
-	<script src="js/bootstrap.min.js"></script>
-	<script src="js/jquery.easing.1.3.js"></script>
-	<script src="js/jquery.waypoints.min.js"></script>
-	<script src="js/jquery.stellar.min.js"></script>
-	<script src="js/owl.carousel.min.js"></script>
-	<script src="js/jquery.magnific-popup.min.js"></script>
-	<script src="js/aos.js"></script>
-	<script src="js/jquery.animateNumber.min.js"></script>
-	<script src="js/scrollax.min.js"></script>
-
-	<!-- Matter.js (2D physics engine) -->
-	<script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script>
-
-	<script>
-	(function () {
-		const canvas = document.getElementById("simCanvas");
-		if (!canvas || !window.Matter) return;
-
-		const { Engine, Render, Runner, Bodies, Composite, Mouse, MouseConstraint } = Matter;
-
-		const parent = canvas.parentElement;
-
-		const engine = Engine.create();
-		engine.gravity.y = 1;
-
-		const render = Render.create({
-		canvas: canvas,
-		engine: engine,
-		options: {
-			wireframes: false,
-			background: "#111",
-			pixelRatio: window.devicePixelRatio || 1
-		}
-		});
-
-		function resize() {
-		const w = parent.clientWidth;
-		const h = 520;
-
-		// CSS size
-		canvas.style.width = "100%";
-		canvas.style.height = h + "px";
-
-		// real pixel size
-		const dpr = window.devicePixelRatio || 1;
-		canvas.width = Math.floor(w * dpr);
-		canvas.height = Math.floor(h * dpr);
-
-		render.options.width = canvas.width;
-		render.options.height = canvas.height;
-		render.options.pixelRatio = dpr;
-		}
-
-		// world boundaries (static)
-		const ground = Bodies.rectangle(500, 600, 2000, 80, { isStatic: true, render:{ fillStyle:"#444" } });
-		const leftWall = Bodies.rectangle(-50, 300, 100, 800, { isStatic: true, render:{ visible:false } });
-		const rightWall = Bodies.rectangle(1050, 300, 100, 800, { isStatic: true, render:{ visible:false } });
-
-		Composite.add(engine.world, [ground, leftWall, rightWall]);
-
-		// balls
-		for (let i = 0; i < 18; i++) {
-		const ball = Bodies.circle(200 + i * 18, 40 + i * 6, 18, {
-			restitution: 0.88,
-			friction: 0.02,
-			render: { fillStyle: "#F96D00" }
-		});
-		Composite.add(engine.world, ball);
-		}
-
-		// mouse interaction
-		const mouse = Mouse.create(render.canvas);
-		const mouseConstraint = MouseConstraint.create(engine, {
-		mouse,
-		constraint: { stiffness: 0.2, render: { visible: false } }
-		});
-		Composite.add(engine.world, mouseConstraint);
-		render.mouse = mouse;
-
-		// run
-		Render.run(render);
-		Runner.run(Runner.create(), engine);
-
-		// initial + responsive
-		resize();
-		window.addEventListener("resize", () => {
-		resize();
-		});
-	})();
-	</script>
-
-	<script src="js/main.js"></script>
-
+<body id="home-section">
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3.5 12h17M13 4.5l7.5 7.5-7.5 7.5"/></symbol>
+    <symbol id="open" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.79-.25.79-.56v-2.16c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.03 1.77 2.71 1.26 3.37.97.1-.75.4-1.26.73-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.46-2.3 1.2-3.11-.12-.3-.52-1.48.11-3.07 0 0 .98-.31 3.2 1.19a11.09 11.09 0 0 1 5.8 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.59.24 2.77.12 3.07.75.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.43-5.3 5.72.42.36.79 1.07.79 2.16v3.18c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/>
+    </symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.8a.85.85 0 0 1 1.3-.73l11 7.2a.87.87 0 0 1 0 1.46l-11 7.2a.85.85 0 0 1-1.3-.73Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4.4" ry="9.6"/><path d="M2.5 12h19"/></symbol>
+  </svg>
+  <a class="skip" href="#main" data-en="Skip to content">본문 바로가기</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#home-section"><img src="profile/mark.svg" alt="" width="38" height="36">Chanwoo Kim</a>
+      <nav id="navigation" aria-label="메인 메뉴" data-label="Main menu">
+        <a href="#projects-section" data-en="Projects">프로젝트</a>
+        <a href="#about-section" data-en="About">소개</a>
+        <a href="#contact-section" data-en="Contact">연락처</a>
+      </nav>
+      <div class="tools">
+        <button id="language" type="button" aria-label="Switch to English" data-label="한국어로 전환" hidden>
+          <svg aria-hidden="true"><use href="#globe"/></svg><span data-en="KO">EN</span>
+        </button>
+        <a class="git" href="https://github.com/Chanwoochan" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg aria-hidden="true"><use href="#github"/></svg><span>GitHub</span><svg aria-hidden="true"><use href="#open"/></svg>
+        </a>
+        <button id="toggle" hidden type="button" aria-controls="navigation" aria-expanded="false" aria-label="메뉴" data-label="Menu"><i></i><i></i></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <p class="eyebrow"><span></span>Robotics Engineer</p>
+          <h1 id="name"><span data-en="Chanwoo Kim">김찬우</span><i></i></h1>
+          <p class="role"><strong data-en="SWAN Robotics">스완로보틱스</strong><span data-en="Pro">프로</span></p>
+          <p class="lead" data-en="I design humanoid upper bodies and study how robots use both hands to grasp and move objects.">휴머노이드 상체를 설계하고, 로봇이 두 손으로<br>물체를 집고 옮기는 방법을 연구합니다.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects-section"><span data-en="View projects">프로젝트 보기</span><svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="btn secondary" href="mujoco_wasm/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#play"/></svg><span data-en="Try DARU">DARU 시뮬레이터</span></a>
+          </div>
+        </div>
+        <figure class="model" aria-label="DARU 상체 렌더링" data-label="DARU upper-body renders">
+          <div class="orbit" aria-hidden="true"></div>
+          <div class="cross a"></div><div class="cross b"></div>
+          <div class="views">
+            <img class="current" src="profile/hero.webp" width="1600" height="1600" alt="DARU 상체 사선 렌더링" data-alt="Three-quarter view of DARU" fetchpriority="high">
+            <img src="profile/front.webp" width="1600" height="1600" alt="DARU 상체 정면 렌더링" data-alt="Front view of DARU" aria-hidden="true" fetchpriority="low">
+            <img src="profile/side.webp" width="1600" height="1600" alt="DARU 상체 측면 렌더링" data-alt="Side view of DARU" aria-hidden="true" fetchpriority="low">
+          </div>
+          <figcaption><span class="signal"></span><strong>DARU</strong><span>Concept render</span></figcaption>
+          <div class="angles" hidden>
+            <button id="prev" aria-label="이전 각도" data-label="Previous angle" type="button"><svg class="left" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <span class="count" aria-live="polite" aria-atomic="true"><b>01</b><i>/</i>03</span>
+            <button id="next" aria-label="다음 각도" data-label="Next angle" type="button"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap projects block" id="projects-section" aria-labelledby="project-title">
+      <div class="section-heading">
+        <h2 id="project-title" data-en="Selected projects">주요 프로젝트</h2>
+        <a class="text-link" href="https://github.com/Chanwoochan?tab=repositories" target="_blank" rel="noopener"><span data-en="All repositories">전체 저장소 보기</span><svg aria-hidden="true"><use href="#open"/></svg></a>
+      </div>
+      <div class="work-grid">
+        <article>
+          <a class="work" href="rok4/" target="_blank" rel="noopener">
+            <div class="poster rok">
+              <img src="profile/rok.webp" width="1600" height="1600" alt="RoK-4" loading="lazy">
+              <span class="category">Humanoid</span>
+              <span class="round"><svg aria-hidden="true"><use href="#open"/></svg></span>
+            </div>
+            <h3>RoK-4</h3>
+            <p data-en="I worked on upper-body robotics and manipulation with the RoK-4 team. Explore the 3D model and watch the robot mirror an operator’s arm and hand movements.">RoK-4 연구팀에서 휴머노이드 상체와 양손 조작을 연구했습니다. 3D 모델로 관절 구조를 살펴보고, 로봇이 사람의 팔과 손동작을 따라 하는 실험 영상을 볼 수 있습니다.</p>
+            <span class="action-link"><span data-en="Explore RoK-4">연구 페이지 보기</span><svg aria-hidden="true"><use href="#open"/></svg></span>
+          </a>
+        </article>
+        <article id="mujoco-section">
+          <a class="work" href="mujoco_wasm/" target="_blank" rel="noopener">
+            <div class="poster sim">
+              <img src="profile/simulator.webp" width="1040" height="620" alt="DARU 시뮬레이션 화면" data-alt="DARU simulation" loading="lazy">
+              <span class="category">Simulation</span>
+              <span class="round"><svg aria-hidden="true"><use href="#play"/></svg></span>
+            </div>
+            <h3>DARU MuJoCo</h3>
+            <p data-en="Move DARU’s hand toward the drawer handle in a browser-based simulation. When the controls light up, select a hand with the Hand button or T key. Hold a position or rotation button to move.">브라우저에서 DARU의 손을 서랍 손잡이까지 움직여 보세요. 조작 패널이 켜지면 Hand 버튼이나 T 키로 손을 고른 뒤, 위치나 회전 버튼을 길게 누르면 됩니다.</p>
+            <span class="action-link"><span data-en="Launch simulator">시뮬레이터 실행</span><svg aria-hidden="true"><use href="#open"/></svg></span>
+          </a>
+        </article>
+      </div>
+      <div class="repo-list">
+        <a href="https://github.com/Chanwoochan/daru_mujoco" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#github"/></svg><strong>DARU V4 · ROS 2</strong>
+          <span data-en="MuJoCo simulation, teleoperation and GR00T inference for ROS 2">MuJoCo 시뮬레이션과 원격 조작, GR00T 추론을 위한 ROS 2 패키지</span>
+          <svg aria-hidden="true"><use href="#open"/></svg>
+        </a>
+        <a href="https://github.com/Chanwoochan/RoK4_upperbody_gripper_0714" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#github"/></svg><strong>RoK-4 · Gripper</strong>
+          <span data-en="MJCF model of the RoK-4 upper body with a gripper">그리퍼를 장착한 RoK-4 상체의 MJCF 모델</span>
+          <svg aria-hidden="true"><use href="#open"/></svg>
+        </a>
+      </div>
+    </section>
+    <section class="bio block" id="about-section" aria-labelledby="bio-title">
+      <div class="wrap bio-grid">
+        <div class="portrait"><img loading="lazy" src="images/about.jpg" width="354" height="472" alt="김찬우" data-alt="Chanwoo Kim"></div>
+        <div class="bio-copy">
+          <p class="eyebrow"><span></span>About me</p>
+          <h2 id="bio-title" data-en="Chanwoo Kim">김찬우</h2>
+          <p data-en="I’m a robotics engineer at SWAN Robotics. To pick up a cup, a robot has to reach with its shoulder and elbow, angle its wrist and close its fingers around the cup. I study how to coordinate these movements.">스완로보틱스 김찬우 프로입니다. 로봇이 컵을 들려면 어깨와 팔꿈치를 함께 움직여 손을 뻗고, 손목 각도를 맞춰 손가락으로 컵을 감싸야 합니다. 저는 이 동작을 구현하는 상체 구조와 제어 방법을 연구합니다.</p>
+          <p data-en="I test arm and hand movements in simulation. I’m also interested in how demonstrations recorded through teleoperation can help robots learn new tasks.">시뮬레이션으로 팔과 손의 움직임을 확인합니다. 사람이 원격으로 로봇을 조작한 기록을 활용해 로봇에게 새로운 작업을 가르치는 데도 관심이 있습니다.</p>
+          <dl>
+            <div><dt data-en="Research">연구 분야</dt><dd data-en="Humanoid upper bodies, manipulation, physical AI">휴머노이드 상체 · 매니퓰레이션 · 피지컬 AI</dd></div>
+            <div><dt data-en="Tools">설계 및 제어</dt><dd>SolidWorks · MuJoCo · ROS 2 · C++ · Python</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact-section">
+    <div class="wrap">
+      <h2 class="eyebrow"><span></span>Contact</h2>
+      <div class="mail-row">
+        <a class="email" href="mailto:kcwjoma@kookmin.ac.kr">kcwjoma@kookmin.ac.kr<svg aria-hidden="true"><use href="#open"/></svg></a>
+        <button type="button" id="copy-email" aria-label="이메일 주소 복사" data-label="Copy email address" hidden><svg aria-hidden="true"><use href="#copy"/></svg></button>
+        <span role="status" id="notice"></span>
+      </div>
+      <div class="footer-line">
+        <span>© Chanwoo Kim</span>
+        <a class="text-link" href="https://github.com/Chanwoochan" target="_blank" rel="noopener">GitHub<svg aria-hidden="true"><use href="#open"/></svg></a>
+        <a class="text-link" href="#home-section"><span data-en="Back to top">맨 위로</span><svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
 </body>
-
 </html>
